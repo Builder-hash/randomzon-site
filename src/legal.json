@@ -1,0 +1,204 @@
+{
+  "info": {
+    "appName": "PassFirst DMV",
+    "companyName": "Randomzon",
+    "website": "https://www.randomzon.com",
+    "contactEmail": "{{CONTACT_EMAIL}}",
+    "mailingAddress": "",
+    "governingState": "California",
+    "effectiveDate": "December 11, 2026"
+  },
+  "terms": {
+    "title": "Terms of Use",
+    "intro": "These Terms of Use (\"Terms\") are an agreement between you and Randomzon (\"we\", \"us\") about your use of the PassFirst DMV app (the \"App\"). By using the App you agree to these Terms. If you don't agree, please don't use the App.",
+    "sections": [
+      {
+        "heading": "1. Who can use the App",
+        "body": [
+          "You must be at least 13 years old to use the App.",
+          "If you are under 18, you may use the App only with the permission of a parent or legal guardian, who agrees to these Terms for you and is responsible for any purchases made on your account."
+        ]
+      },
+      {
+        "heading": "2. A study tool, not the DMV",
+        "body": [
+          "PassFirst DMV is an independent study tool. It is not affiliated with, endorsed by, or connected to the California Department of Motor Vehicles (DMV) or any government agency.",
+          "The App helps you prepare for the permit knowledge test. It does not issue permits or licenses, schedule tests, or guarantee that you will pass. The official California Driver Handbook and the DMV are the final word on traffic laws and test requirements."
+        ]
+      },
+      {
+        "heading": "3. AI-generated content",
+        "body": [
+          "Quiz questions, explanations, road-scan results and instructor answers are created with artificial intelligence. We work to ground them in the official handbook, but AI can make mistakes.",
+          {
+            "bullets": [
+              "Always check important rules against the official California Driver Handbook.",
+              "Never use the App while driving. Only scan signs or curbs when you are safely parked or walking, and never as a substitute for paying attention to the road.",
+              "Road-scan results are for studying only and are not legal advice about where you may park or drive."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "4. Purchases and subscriptions",
+        "body": [
+          "Some features require a purchase. All purchases are processed by Apple (App Store) or Google (Google Play), not by us, and are subject to their terms.",
+          {
+            "bullets": [
+              "Weekly subscription: billed every week to your App Store or Google Play account. It renews automatically unless you cancel at least 24 hours before the end of the current week. You can cancel anytime in your device's subscription settings; access continues until the end of the paid week.",
+              "60-Day Pass: a one-time purchase that gives 60 days of access from the date of purchase. It does not renew and you will not be charged again.",
+              "Lifetime Pass: a one-time purchase that gives access for as long as we offer the App."
+            ]
+          },
+          "Prices are shown in the App before you buy and may vary by country. Refund requests are handled by Apple or Google under their refund policies. Deleting the App does not cancel a subscription."
+        ]
+      },
+      {
+        "heading": "5. Your account and the parent link",
+        "body": [
+          "You are responsible for activity on your account. If you turn on the parent share link, anyone with that link can see your first name, readiness score, weak areas and study streak. You can turn the link off or reset it at any time."
+        ]
+      },
+      {
+        "heading": "6. Acceptable use",
+        "body": [
+          "Please don't misuse the App. For example, don't:",
+          {
+            "bullets": [
+              "upload photos of people, license plates or private property beyond what's needed to scan a sign or road marking;",
+              "try to get around payment, copy or resell the App's content, or overload or attack our systems;",
+              "use the App to cheat during an official test."
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "7. Our content",
+        "body": [
+          "The App, its design and its original content belong to Randomzon. The California Driver Handbook is a public document of the State of California. We give you a personal, non-transferable license to use the App for your own studying."
+        ]
+      },
+      {
+        "heading": "8. Disclaimers",
+        "body": [
+          "The App is provided \"as is\" and \"as available.\" To the fullest extent the law allows, we make no warranties about the App, including that it is error-free, always available, or that using it will result in passing any test."
+        ]
+      },
+      {
+        "heading": "9. Limitation of liability",
+        "body": [
+          "To the fullest extent the law allows, Randomzon is not liable for indirect, incidental or consequential damages, or for any loss arising from reliance on AI-generated content. Our total liability for any claim is limited to the amount you paid for the App in the 12 months before the claim."
+        ]
+      },
+      {
+        "heading": "10. Apple App Store",
+        "body": [
+          "If you got the App from Apple's App Store: these Terms are between you and us, not Apple. Apple is not responsible for the App or its content, has no obligation to provide support for it, and is a third-party beneficiary of these Terms with the right to enforce them against you."
+        ]
+      },
+      {
+        "heading": "11. Changes and termination",
+        "body": [
+          "We may update the App or these Terms. If we make important changes, we'll let you know in the App. We may suspend access if these Terms are broken. You can stop using the App at any time."
+        ]
+      },
+      {
+        "heading": "12. Governing law and contact",
+        "body": [
+          "These Terms are governed by the laws of the State of California, without regard to conflict-of-law rules. Questions? Contact us at {{CONTACT_EMAIL}}."
+        ]
+      }
+    ]
+  },
+  "privacy": {
+    "title": "Privacy Policy",
+    "intro": "This Privacy Policy explains what information PassFirst DMV (operated by Randomzon) collects, how we use it, and the choices you have. We built the App for teens and parents, so we collect as little as we can.",
+    "sections": [
+      {
+        "heading": "1. Information we collect",
+        "body": [
+          {
+            "bullets": [
+              "Study setup: your state, approximate test date and daily goal.",
+              "Profile: an optional display name (we suggest a first name only).",
+              "Study activity: quiz questions you answer, your answers, scores by topic, readiness score and study streak.",
+              "Road-scan photos: photos you choose to take of road signs, curbs or intersections, and the results.",
+              "Questions you ask the AI instructor.",
+              "Purchase status: which plan you have and when it started or ends (from Apple/Google through RevenueCat). We never see your payment card details.",
+              "Technical data: an anonymous app user ID, device type, app version and crash/error logs."
+            ]
+          },
+          "We do not ask for your email, phone number, home address, precise location or contacts to use the App. We do not access your photo library; only photos you take inside the Road Scanner are used."
+        ]
+      },
+      {
+        "heading": "2. How we use it",
+        "body": [
+          {
+            "bullets": [
+              "to run the App: create quizzes, score answers, explain rules and show your progress;",
+              "to focus practice on the topics you find hardest;",
+              "to unlock features you've paid for and prevent abuse of the free trial;",
+              "to fix bugs and keep the App secure."
+            ]
+          },
+          "We do not use your information for advertising, and we do not build advertising profiles."
+        ]
+      },
+      {
+        "heading": "3. Who we share it with",
+        "body": [
+          "We do not sell or share your personal information for cross-context behavioral advertising. We share information only with service providers that help us run the App, under contracts that limit how they use it:",
+          {
+            "bullets": [
+              "Anthropic (Claude AI): receives quiz prompts, your instructor questions and road-scan photos to generate answers. Under Anthropic's commercial terms, this data is not used to train their AI models by default.",
+              "Supabase: stores your account and study data.",
+              "RevenueCat, Apple and Google: process and confirm purchases.",
+              "Expo: delivers app updates and error reports."
+            ]
+          },
+          "We may also disclose information if required by law, or to protect the safety of our users."
+        ]
+      },
+      {
+        "heading": "4. The parent share link",
+        "body": [
+          "The parent link is off by default. If you turn it on, anyone with the link can see your first name, readiness score, weak areas, study streak and test date. It never shows your photos, answers or questions. You can turn it off or reset the link at any time."
+        ]
+      },
+      {
+        "heading": "5. Children and teens",
+        "body": [
+          "The App is not intended for children under 13, and we do not knowingly collect personal information from them. If you believe a child under 13 has used the App, contact us and we will delete their information.",
+          "We do not sell or share the personal information of anyone under 16."
+        ]
+      },
+      {
+        "heading": "6. How long we keep it",
+        "body": [
+          "We keep your study data while you use the App. Road-scan photos are kept so you can review past scans, and you can delete them at any time. If you delete your account, we delete your personal information within 30 days, except where we must keep limited records (for example, purchase records) by law."
+        ]
+      },
+      {
+        "heading": "7. Your choices and rights",
+        "body": [
+          "You (or your parent or guardian) can ask to see, correct, download or delete your information by emailing {{CONTACT_EMAIL}}. We will respond within 45 days. We won't treat you differently for exercising these rights.",
+          "California residents have additional rights under the California Consumer Privacy Act, including the right to know, delete, correct, and opt out of the sale or sharing of personal information (we don't sell or share it). Users under 18 in California can also ask us to remove content they posted in the App.",
+          "\"Do Not Track\": the App does not track you across other apps or websites, so it does not change behavior based on Do Not Track signals."
+        ]
+      },
+      {
+        "heading": "8. Security",
+        "body": [
+          "Information is encrypted in transit, and each user's data is protected so only that user can access it. No system is perfectly secure, so please keep your device protected."
+        ]
+      },
+      {
+        "heading": "9. Changes and contact",
+        "body": [
+          "If we change this policy, we'll update the date below and let you know in the App for important changes. Questions or requests: {{CONTACT_EMAIL}}."
+        ]
+      }
+    ]
+  }
+}
